@@ -1,0 +1,83 @@
+[
+  {
+    "author_name": "Sarah Jenkins",
+    "author_role": "VP of Talent Acquisition at Netflix",
+    "company": "Netflix",
+    "source_type": "linkedin_post",
+    "source_url": "https://www.linkedin.com/posts/sarah-jenkins-netflix-recruiting-pain",
+    "published_date": "2026-05-25",
+    "text": "I am absolutely drowning with our engineering headcount targets this quarter! My recruiting team is overwhelmed with over 80 open reqs right now and our interview process is too slow to close candidates before they get snapped up by competitors. We are experiencing severe recruiter burnout on the ground because we are understaffed. If we do not speed up our hiring process, we will miss our product roadmap deadlines."
+  },
+  {
+    "author_name": "Marcus Vance",
+    "author_role": "CHRO at Microsoft",
+    "company": "Microsoft",
+    "source_type": "shrm",
+    "source_url": "https://www.shrm.org/executive-hiring-struggles-microsoft-vance",
+    "published_date": "2026-05-20",
+    "text": "In our latest executive alignment meeting, I shared my concerns about our talent acquisition bandwidth. We are struggling to fill key roles due to a lack of alignment. My TA team is understaffed, and we have a major backlog in scheduling interviews. We are experiencing inconsistent evaluation across teams because hiring managers are using different criteria, creating a massive bottleneck in our feedback loops."
+  },
+  {
+    "author_name": "Alex Rivera",
+    "author_role": "Lead Technical Recruiter @ Stripe",
+    "company": "Stripe",
+    "source_type": "linkedin_post",
+    "source_url": "https://www.linkedin.com/posts/alex-rivera-stripe-interview-delays",
+    "published_date": "2026-05-24",
+    "text": "Our interview process is dragging on for weeks, and we are losing top-tier candidates. As a recruiter on the ground, I can see how frustrating this is for applicants. We need to speed up scheduling. Our time to fill is climbing, and our hiring managers aren't aligned, causing inconsistent evaluation and endless debrief loops."
+  },
+  {
+    "author_name": "David Miller",
+    "author_role": "Talent Operations Director at Acme Corp",
+    "company": "Acme Corp",
+    "source_type": "linkedin_post",
+    "source_url": "https://www.linkedin.com/posts/david-miller-acme-talent-trends",
+    "published_date": "2026-05-15",
+    "text": "Industry reports show that recruiters are burnt out across the board and interview speed is a major issue in 2026. Many organizations suffer from inconsistent evaluation during hiring, leading to quality of hire concerns. Companies must adapt to these challenges."
+  },
+  {
+    "author_name": "Josh Bersin",
+    "author_role": "HR Industry Analyst",
+    "company": "Josh Bersin Academy",
+    "source_type": "hr_dive",
+    "source_url": "https://www.hrdive.com/trends-in-recruiting-2026",
+    "published_date": "2026-05-22",
+    "text": "Many companies are facing recruiter overload and high time-to-hire pressure in today's tight labor market. The average time to fill has increased, causing business leaders to worry about bad hires. HR departments must adopt automation to streamline interview speed and fix inconsistent evaluation methods."
+  },
+  {
+    "author_name": "Priya Nair",
+    "author_role": "Head of Recruiting at Datadog",
+    "company": "Datadog",
+    "source_type": "linkedin_post",
+    "source_url": "https://www.linkedin.com/posts/priya-nair-datadog-hiring-ops",
+    "published_date": "2026-05-23",
+    "text": "Our recruiting team is stretched thin this quarter with too many open reqs. We are behind on interview feedback, and hiring managers are using different criteria in debriefs — inconsistent evaluation is slowing us down. We need to improve interview speed before we lose more candidates to competitors."
+  },
+  {
+    "author_name": "Tom Okonkwo",
+    "author_role": "Recruiting Manager at Shopify",
+    "company": "Shopify",
+    "source_type": "linkedin_post",
+    "source_url": "https://www.linkedin.com/posts/tom-okonkwo-shopify-ta-metrics",
+    "published_date": "2026-05-18",
+    "text": "I've been talking with peers about recruiter burnout across the industry. Our time to hire metrics aren't where we want them, and I keep hearing about inconsistent evaluation when teams debrief. Still working through how much of this is our process versus the market."
+  },
+  {
+    "author_name": "Jane Blogger",
+    "author_role": "General HR Blogger",
+    "company": "Unknown",
+    "source_type": "unknown",
+    "source_url": "https://unknownblog.com/hiring-tips",
+    "published_date": "2026-05-01",
+    "text": "Here are 5 tips to improve your hiring process. Make sure to screen candidate resumes thoroughly and maintain standard interview questions. This helps you build a good pipeline."
+  },
+  {
+    "author_name": "Sarah Jenkins",
+    "author_role": "VP of Talent Acquisition at Netflix",
+    "company": "Netflix",
+    "source_type": "linkedin_post",
+    "source_url": "https://www.linkedin.com/posts/sarah-jenkins-netflix-recruiting-pain",
+    "published_date": "2026-05-25",
+    "text": "I am absolutely drowning with our engineering headcount targets this quarter! My recruiting team is overwhelmed with over 80 open reqs right now and our interview process is too slow to close candidates before they get snapped up by competitors. We are experiencing severe recruiter burnout on the ground because we are understaffed. If we do not speed up our hiring process, we will miss our product roadmap deadlines."
+  }
+]

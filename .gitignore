@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.serverless/
+node_modules/
+output/signals.db
+output/test_signals.db
+*.log

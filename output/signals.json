@@ -1,0 +1,221 @@
+[
+  {
+    "id": 167,
+    "company": "Microsoft",
+    "author_name": "Marcus Vance",
+    "author_role": "CHRO at Microsoft",
+    "role_classification": "decision_maker",
+    "signal_type": "inconsistent_evaluation",
+    "source_type": "shrm",
+    "source_url": "https://www.shrm.org/executive-hiring-struggles-microsoft-vance",
+    "matched_keywords": [
+      "inconsistent evaluation",
+      "lack of alignment"
+    ],
+    "matched_phrases": [
+      "We are struggling to fill key roles due to a lack of alignment",
+      "We are experiencing inconsistent evaluation across teams because hiring managers are using different criteria, creating a massive bottleneck in our feedback loops"
+    ],
+    "signal_score": 100,
+    "confidence_level": "high",
+    "detected_at": "2026-05-27T15:06:05.774393+00:00",
+    "reason": "Detected 'inconsistent evaluation' signal expressed by a decision maker (CHRO at Microsoft) at Microsoft showing direct, firsthand operational ownership of this issue.",
+    "score_breakdown": {
+      "author_role": 30,
+      "source_credibility": 20,
+      "firsthand_pain": 25,
+      "pain_intensity": 15,
+      "recency_weight": 10
+    }
+  },
+  {
+    "id": 166,
+    "company": "Microsoft",
+    "author_name": "Marcus Vance",
+    "author_role": "CHRO at Microsoft",
+    "role_classification": "decision_maker",
+    "signal_type": "recruiter_overload",
+    "source_type": "shrm",
+    "source_url": "https://www.shrm.org/executive-hiring-struggles-microsoft-vance",
+    "matched_keywords": [
+      "understaffed",
+      "backlog"
+    ],
+    "matched_phrases": [
+      "My TA team is understaffed, and we have a major backlog in scheduling interviews"
+    ],
+    "signal_score": 100,
+    "confidence_level": "high",
+    "detected_at": "2026-05-27T15:06:05.774148+00:00",
+    "reason": "Detected 'recruiter overload' signal expressed by a decision maker (CHRO at Microsoft) at Microsoft showing direct, firsthand operational ownership of this issue.",
+    "score_breakdown": {
+      "author_role": 30,
+      "source_credibility": 20,
+      "firsthand_pain": 25,
+      "pain_intensity": 15,
+      "recency_weight": 10
+    }
+  },
+  {
+    "id": 165,
+    "company": "Netflix",
+    "author_name": "Sarah Jenkins",
+    "author_role": "VP of Talent Acquisition at Netflix",
+    "role_classification": "decision_maker",
+    "signal_type": "recruiter_overload",
+    "source_type": "linkedin_post",
+    "source_url": "https://www.linkedin.com/posts/sarah-jenkins-netflix-recruiting-pain",
+    "matched_keywords": [
+      "understaffed"
+    ],
+    "matched_phrases": [
+      "We are experiencing severe recruiter burnout on the ground because we are understaffed"
+    ],
+    "signal_score": 94,
+    "confidence_level": "high",
+    "detected_at": "2026-05-27T15:06:05.765902+00:00",
+    "reason": "Detected 'recruiter overload' signal expressed by a decision maker (VP of Talent Acquisition at Netflix) at Netflix showing direct, firsthand operational ownership of this issue.",
+    "score_breakdown": {
+      "author_role": 30,
+      "source_credibility": 14,
+      "firsthand_pain": 25,
+      "pain_intensity": 15,
+      "recency_weight": 10
+    }
+  },
+  {
+    "id": 170,
+    "company": "Datadog",
+    "author_name": "Priya Nair",
+    "author_role": "Head of Recruiting at Datadog",
+    "role_classification": "hiring_owner",
+    "signal_type": "inconsistent_evaluation",
+    "source_type": "linkedin_post",
+    "source_url": "https://www.linkedin.com/posts/priya-nair-datadog-hiring-ops",
+    "matched_keywords": [
+      "inconsistent evaluation"
+    ],
+    "matched_phrases": [
+      "We are behind on interview feedback, and hiring managers are using different criteria in debriefs \u2014 inconsistent evaluation is slowing us down"
+    ],
+    "signal_score": 74,
+    "confidence_level": "medium",
+    "detected_at": "2026-05-27T15:06:05.795393+00:00",
+    "reason": "Detected 'inconsistent evaluation' signal expressed by a hiring owner (Head of Recruiting at Datadog) at Datadog showing direct, firsthand operational ownership of this issue.",
+    "score_breakdown": {
+      "author_role": 20,
+      "source_credibility": 14,
+      "firsthand_pain": 25,
+      "pain_intensity": 5,
+      "recency_weight": 10
+    }
+  },
+  {
+    "id": 169,
+    "company": "Datadog",
+    "author_name": "Priya Nair",
+    "author_role": "Head of Recruiting at Datadog",
+    "role_classification": "hiring_owner",
+    "signal_type": "recruiter_overload",
+    "source_type": "linkedin_post",
+    "source_url": "https://www.linkedin.com/posts/priya-nair-datadog-hiring-ops",
+    "matched_keywords": [
+      "too many open reqs"
+    ],
+    "matched_phrases": [
+      "Our recruiting team is stretched thin this quarter with too many open reqs"
+    ],
+    "signal_score": 74,
+    "confidence_level": "medium",
+    "detected_at": "2026-05-27T15:06:05.795201+00:00",
+    "reason": "Detected 'recruiter overload' signal expressed by a hiring owner (Head of Recruiting at Datadog) at Datadog showing direct, firsthand operational ownership of this issue.",
+    "score_breakdown": {
+      "author_role": 20,
+      "source_credibility": 14,
+      "firsthand_pain": 25,
+      "pain_intensity": 5,
+      "recency_weight": 10
+    }
+  },
+  {
+    "id": 168,
+    "company": "Datadog",
+    "author_name": "Priya Nair",
+    "author_role": "Head of Recruiting at Datadog",
+    "role_classification": "hiring_owner",
+    "signal_type": "interview_speed",
+    "source_type": "linkedin_post",
+    "source_url": "https://www.linkedin.com/posts/priya-nair-datadog-hiring-ops",
+    "matched_keywords": [
+      "interview speed"
+    ],
+    "matched_phrases": [
+      "We need to improve interview speed before we lose more candidates to competitors"
+    ],
+    "signal_score": 74,
+    "confidence_level": "medium",
+    "detected_at": "2026-05-27T15:06:05.795007+00:00",
+    "reason": "Detected 'interview speed' signal expressed by a hiring owner (Head of Recruiting at Datadog) at Datadog showing direct, firsthand operational ownership of this issue.",
+    "score_breakdown": {
+      "author_role": 20,
+      "source_credibility": 14,
+      "firsthand_pain": 25,
+      "pain_intensity": 5,
+      "recency_weight": 10
+    }
+  },
+  {
+    "id": 172,
+    "company": "Shopify",
+    "author_name": "Tom Okonkwo",
+    "author_role": "Recruiting Manager at Shopify",
+    "role_classification": "hiring_owner",
+    "signal_type": "time_to_hire_pressure",
+    "source_type": "linkedin_post",
+    "source_url": "https://www.linkedin.com/posts/tom-okonkwo-shopify-ta-metrics",
+    "matched_keywords": [
+      "time to hire"
+    ],
+    "matched_phrases": [
+      "Our time to hire metrics aren't where we want them, and I keep hearing about inconsistent evaluation when teams debrief"
+    ],
+    "signal_score": 44,
+    "confidence_level": "weak",
+    "detected_at": "2026-05-27T15:06:05.819215+00:00",
+    "reason": "Detected 'time to hire pressure' signal expressed by a hiring owner (Recruiting Manager at Shopify) at Shopify referencing generic or market-wide observations.",
+    "score_breakdown": {
+      "author_role": 20,
+      "source_credibility": 14,
+      "firsthand_pain": 0,
+      "pain_intensity": 0,
+      "recency_weight": 10
+    }
+  },
+  {
+    "id": 171,
+    "company": "Shopify",
+    "author_name": "Tom Okonkwo",
+    "author_role": "Recruiting Manager at Shopify",
+    "role_classification": "hiring_owner",
+    "signal_type": "inconsistent_evaluation",
+    "source_type": "linkedin_post",
+    "source_url": "https://www.linkedin.com/posts/tom-okonkwo-shopify-ta-metrics",
+    "matched_keywords": [
+      "inconsistent evaluation"
+    ],
+    "matched_phrases": [
+      "Our time to hire metrics aren't where we want them, and I keep hearing about inconsistent evaluation when teams debrief"
+    ],
+    "signal_score": 44,
+    "confidence_level": "weak",
+    "detected_at": "2026-05-27T15:06:05.818731+00:00",
+    "reason": "Detected 'inconsistent evaluation' signal expressed by a hiring owner (Recruiting Manager at Shopify) at Shopify referencing generic or market-wide observations.",
+    "score_breakdown": {
+      "author_role": 20,
+      "source_credibility": 14,
+      "firsthand_pain": 0,
+      "pain_intensity": 0,
+      "recency_weight": 10
+    }
+  }
+]

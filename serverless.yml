@@ -1,0 +1,29 @@
+service: hiring-intent-detector
+
+frameworkVersion: "3"
+
+provider:
+  name: aws
+  runtime: python3.11
+  stage: local
+  region: us-east-1
+  memorySize: 256
+  timeout: 120
+
+functions:
+  analyze:
+    handler: handler.lambda_analyze
+    description: Run hiring-pain detection on a local JSON file or live RSS feeds
+  export:
+    handler: handler.lambda_export
+    description: Export all signals from SQLite to output/signals.json
+
+package:
+  patterns:
+    - "!node_modules/**"
+    - "!.serverless/**"
+    - "!output/**"
+    - "!ai-tool-usage-log/**"
+    - "!.git/**"
+    - "!**/__pycache__/**"
+    - "!**/*.pyc"
